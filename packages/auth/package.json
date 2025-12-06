@@ -1,0 +1,25 @@
+{
+  "name": "@articles-app/auth",
+  "exports": {
+    ".": {
+      "default": "./src/index.ts"
+    },
+    "./*": {
+      "default": "./src/*.ts"
+    }
+  },
+  "type": "module",
+  "scripts": {},
+  "devDependencies": {
+    "@articles-app/config": "*"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "better-auth": "^1.4.5",
+    "dotenv": "^17.2.2",
+    "zod": "^4.1.11",
+    "@articles-app/db": "*"
+  }
+}
